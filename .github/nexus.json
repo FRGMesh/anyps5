@@ -1,0 +1,10 @@
+{
+  "nexus": 1,
+  "issues": [
+    1
+  ],
+  "read": [
+    "CONTRIBUTING.md",
+    "docs/dev/BUILD.md"
+  ]
+}
